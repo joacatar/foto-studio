@@ -9,3 +9,7 @@ An iPad app for a very young photographer (made for a 4-year-old who can't read 
 To install it on your own iPad: open `FotoEstudio.swiftpm` in Xcode on a Mac, pick your Personal Team under Signing, connect the iPad and press Run. You can set the child's name in Zona de papás.
 
 Phomemo printing uses the community-documented protocol (see vivier/phomemo-tools). It isn't affiliated with Phomemo or Apple.
+
+## Design
+
+The original design doc (written before the app was built) is in [docs/DESIGN.md](docs/DESIGN.md).
