@@ -198,7 +198,7 @@ struct HomeView: View {
         }
     }
 
-    /// "¡Hola the kid!" on launch and whenever she comes back to the app (not twice in a row).
+    /// "¡Hola!" greeting on launch and whenever the kid comes back to the app (not twice in a row).
     private func greet() {
         if let last = greetedAt, Date().timeIntervalSince(last) < 20 { return }
         greetedAt = Date()

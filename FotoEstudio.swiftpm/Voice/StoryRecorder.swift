@@ -1,7 +1,7 @@
 import AVFoundation
 import Speech
 
-/// Talk-to-caption: the kid tells the story of her photo and it becomes text.
+/// Talk-to-caption: the kid tells the story of a photo and it becomes text.
 /// Uses Apple's speech recognition on the iPad itself when available (no internet needed).
 @MainActor
 final class StoryRecorder: ObservableObject {

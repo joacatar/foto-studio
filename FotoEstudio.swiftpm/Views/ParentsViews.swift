@@ -4,7 +4,7 @@ import PhotosUI
 import SwiftUI
 
 /// Screen 12 · Puerta de adultos: dark, a padlock, and two circles that must be
-/// held at the same time for 3 seconds (hard for a 4-year-old by accident).
+/// held at the same time for 3 seconds (hard for a young kid to trigger by accident).
 struct AdultGateView: View {
     @EnvironmentObject private var settings: AppSettings
     @Environment(\.dismiss) private var dismiss
