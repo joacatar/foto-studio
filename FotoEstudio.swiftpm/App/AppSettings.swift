@@ -13,7 +13,7 @@ final class AppSettings: ObservableObject {
     @Published var language: AppLanguage {
         didSet { defaults.set(language.rawValue, forKey: "language") }
     }
-    /// Speak the name of every button the kid taps (she can't read yet).
+    /// Speak the name of every button the kid taps (voice guidance for young kids).
     @Published var voiceLabels: Bool {
         didSet { defaults.set(voiceLabels, forKey: "voiceLabels") }
     }

@@ -1,6 +1,6 @@
 import AVFoundation
 
-/// Reads button names and captions out loud, so a pre-reader can use the app.
+/// Reads button names and captions out loud, so young kids can use the app with voice guidance.
 /// Uses the most natural voice installed on the iPad (Premium > Enhanced > basic),
 /// or the one a grown-up chose in the Zona de papás.
 final class Speaker {

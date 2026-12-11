@@ -15,7 +15,7 @@ Foto Estudio v1 is an iPad app, in Spanish first, for a 4-year-old: she sees the
 
 **What v1 must get right:**
 
-- She can do the whole loop (pick, decorate, print) without reading a word.
+- She can do the whole loop (pick, decorate, print) using only pictures and voice.
 - Nothing she does can lose a photo or break the tablet. Every edit is a copy, and undo is always one tap away.
 - The child brings in and prints her own photos; a parent sets the limits and settings.
 
@@ -67,7 +67,7 @@ Everything in the child's part of the app works by pictures and voice; only sett
 
 Based on common kids' app practice; tuned by watching her use it.
 
-- **No reading needed.** Every button is a picture. Tapping it also says its name out loud in Spanish ("¡Pegatinas!") using the iPad's built-in voices, so she learns the tools. English is a switch in the parent area.
+- **Pictures and voice.** Every button is a picture. Tapping it also says its name out loud in Spanish ("¡Pegatinas!") using the iPad's built-in voices, so she learns the tools. English is a switch in the parent area.
 - **Huge targets.** Buttons at least 96 dp (about 1.5 cm), well apart, with nothing important near the screen edges where palms rest.
 - **Nothing destructive.** No delete button for her. Edits are saved as a new copy automatically; the original is always kept.
 - **Undo is always there,** as one large arrow, many steps deep.
