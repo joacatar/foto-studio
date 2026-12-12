@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
 
-// Foto Estudio: an iPad app for a 4-year-old photographer.
+// Foto Estudio: an iPad app for young photographers.
 // Open this folder ("the kidStudio.swiftpm") in Xcode on the Mac, pick your team
 // under Signing, plug in the iPad and press Run.
 
